@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meadowlay Farm — Pasture-raised eggs from Colorado's Front Range</title>
+<meta name="description" content="Pasture-raised eggs from 1,800 hens on 40 acres north of Fort Collins, Colorado. Laid Monday, at your door Tuesday.">
+<meta name="theme-color" content="#33220F">
+<link rel="icon" href="./favicon.svg">
+<script>var d=document.documentElement;d.classList.add("js");if(matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("rm");</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <filter id="liquid" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.011 0.018" numOctaves="2" seed="11" result="n"/>
+    <feGaussianBlur in="n" stdDeviation="1.6" result="nb"/>
+    <feDisplacementMap in="SourceGraphic" in2="nb" scale="11" xChannelSelector="R" yChannelSelector="G"/>
+  </filter></defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="brand" href="#top" aria-label="Meadowlay Farm, home">
+      <svg class="brand__mark" viewBox="0 0 24 30" aria-hidden="true"><path d="M12 1C6.5 1 2 11 2 19a10 10 0 0 0 20 0C22 11 17.5 1 12 1z" fill="currentColor"/></svg>
+      <span>Meadowlay Farm</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#eggs">The eggs</a>
+      <a href="#hens">Hens &amp; pasture</a>
+      <a href="#delivery">Delivery</a>
+      <a href="#family">The family</a>
+    </nav>
+    <a class="btn btn--yolk nav__order" href="#order">Order <span class="nav__count" data-cart-count aria-label="items in cart">0</span></a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="hero__media" aria-hidden="true">
+    <img class="hero__poster" src="./media/hero-poster.webp" alt="" fetchpriority="high">
+    <video id="heroVideo" muted loop playsinline preload="auto"></video>
+  </div>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <canvas class="hero__hen" id="henCanvas" aria-hidden="true"></canvas>
+  <span class="hero__say" id="henSay" aria-hidden="true"></span>
+  <div class="wrap hero__body">
+    <p class="label label--cream">Pasture-raised eggs &middot; Front Range, Colorado</p>
+    <h1 class="display">Eggs from hens who&rsquo;d rather be outside.</h1>
+    <div class="hero__cta">
+      <a class="btn btn--yolk btn--lg" href="#order">Order eggs</a>
+      <a class="textlink textlink--cream" href="#hens">See the pasture</a>
+    </div>
+  </div>
+  <dl class="wrap hero__facts">
+    <div><dt>On the farm</dt><dd>1,800 hens</dd></div>
+    <div><dt>Out on grass</dt><dd>40 acres</dd></div>
+    <div><dt>Laid to doorstep</dt><dd>Under 48 hours</dd></div>
+  </dl>
+</section>
+
+<section class="intro">
+  <div class="wrap grid">
+    <p class="label intro__label">Since 2009</p>
+    <p class="intro__text">We keep 1,800 hens on 40 acres of grass north of Fort Collins. They go out at first light, eat bugs, clover and a little non-GMO corn, and lay wherever they like &mdash; <em>mostly</em> in the nest boxes. We collect twice a day, pack every carton ourselves, and drive it to you.</p>
+    <a class="textlink intro__link" href="#hens">How a day on the farm goes</a>
+  </div>
+</section>
+
+<section class="eggs" id="eggs" aria-labelledby="eggs-title">
+  <div class="eggs__track">
+    <div class="eggs__stage">
+      <canvas class="eggs__canvas" id="cartonCanvas" aria-hidden="true"></canvas>
+      <picture class="eggs__fallback">
+        <img id="cartonFallback" src="./media/carton-exploded.webp" alt="A moulded-pulp carton of a dozen eggs, taken apart: the lid above, twelve eggs floating over the tray.">
+      </picture>
+
+      <div class="wrap eggs__head">
+        <p class="label">The eggs</p>
+        <h2 class="h2" id="eggs-title"><span class="t t--a is-on">A dozen, <em>taken apart.</em></span><span class="t t--b" aria-hidden="true">Pick your <em>dozen.</em></span></h2>
+      </div>
+
+      <div class="wrap eggs__steps" aria-live="off">
+        <p class="step is-on" data-step="0"><span class="label">01 / The carton</span>Twelve large eggs in a moulded-pulp carton. Nothing else goes in the box.</p>
+        <p class="step" data-step="1"><span class="label">02 / The pulp</span>The carton is pressed from recycled paper. It goes in the compost or the recycling bin, your pick.</p>
+        <p class="step" data-step="2"><span class="label">03 / The eggs</span>Every egg is a little different in size and shade. We think that&rsquo;s the point.</p>
+      </div>
+
+      <ul class="callouts" aria-label="What is in the carton">
+        <li class="callout" data-side="left"><i class="callout__dot"></i><i class="callout__line"></i><span class="callout__text"><b>Pasture-raised</b><small>About 970 sq ft of grass per hen</small></span></li>
+        <li class="callout" data-side="right"><i class="callout__dot"></i><i class="callout__line"></i><span class="callout__text"><b>Collected daily</b><small>7 a.m. and 2 p.m., by hand</small></span></li>
+        <li class="callout" data-side="right"><i class="callout__dot"></i><i class="callout__line"></i><span class="callout__text"><b>Graded large</b><small>At least 24 oz to the dozen</small></span></li>
+        <li class="callout" data-side="right"><i class="callout__dot"></i><i class="callout__line"></i><span class="callout__text"><b>Pressed pulp</b><small>Recycled paper, no plastic</small></span></li>
+      </ul>
+
+      <ul class="legend" id="legend" aria-label="What is in the carton">
+        <li><b>Pasture-raised</b><small>About 970 sq ft of grass per hen</small></li>
+        <li><b>Collected daily</b><small>7 a.m. and 2 p.m., by hand</small></li>
+        <li><b>Graded large</b><small>At least 24 oz to the dozen</small></li>
+        <li><b>Pressed pulp</b><small>Recycled paper, no plastic</small></li>
+      </ul>
+
+      <aside class="order" id="order" aria-label="Order eggs">
+        <p class="label">Order &middot; Front Range delivery</p>
+        <h3 class="order__title">Pick your eggs</h3>
+        <div class="opt" role="radiogroup" aria-label="Size">
+          <p class="label">Size</p>
+          <label class="chip"><input type="radio" name="size" value="12" checked><span><b>A dozen</b><i>$9.00</i></span></label>
+          <label class="chip"><input type="radio" name="size" value="24"><span><b>Two dozen</b><i>$17.00</i></span></label>
+        </div>
+        <div class="opt" role="radiogroup" aria-label="Shell colour">
+          <p class="label">Shell</p>
+          <label class="chip"><input type="radio" name="shell" value="brown" checked><span><u class="sw sw--brown"></u><b>Brown</b></span></label>
+          <label class="chip"><input type="radio" name="shell" value="white"><span><u class="sw sw--white"></u><b>White</b></span></label>
+        </div>
+        <button class="btn btn--brown btn--block" id="addBtn" type="button">Add to cart <span class="btn__price" id="addPrice">$9.00</span></button>
+        <p class="order__note">Same price, brown or white. Delivery is included on the Front Range.</p>
+        <div class="cart" aria-live="polite">
+          <p class="label">Your cart</p>
+          <ul id="cartList"><li class="cart__empty">Nothing yet.</li></ul>
+          <p class="cart__total"><span>Total</span><b id="cartTotal">$0.00</b></p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="hens" id="hens">
+  <div class="wrap">
+    <div class="grid hens__intro">
+      <figure class="ph hens__big"><img src="./media/pasture-hen.webp" alt="A brown hen standing in green pasture with other hens behind her" loading="lazy"></figure>
+      <div class="hens__text">
+        <p class="label">Hens &amp; pasture</p>
+        <h2 class="h2">Twelve paddocks. <em>One flock at a time.</em></h2>
+        <p>Our hens live in three flocks of 600, each with a portable coop on wheels. Every three days the coop gets towed to a fresh paddock, so the grass has about five weeks to grow back before they return.</p>
+        <p>We&rsquo;ve counted: it comes to roughly 970 square feet of pasture per hen. Most of the time they use about a tenth of it and stay close to the shade cart. Hens are like that.</p>
+      </div>
+    </div>
+
+    <dl class="facts">
+      <div><dt>1,800</dt><dd><b>Hens</b>Three flocks of 600, mostly Rhode Island Reds and Barred Rocks</dd></div>
+      <div><dt>40</dt><dd><b>Acres</b>Twelve paddocks of orchard grass, clover and chicory</dd></div>
+      <div><dt>3</dt><dd><b>Days per paddock</b>Then the coop rolls to the next one</dd></div>
+      <div><dt>970</dt><dd><b>Sq ft per hen</b>Many times the pasture-raised minimum</dd></div>
+    </dl>
+
+    <div class="grid hens__day">
+      <figure class="ph hens__p1"><img src="./media/flock.webp" alt="A flock of brown hens scratching in the straw" loading="lazy"></figure>
+      <div class="day">
+        <p class="label">A day out there</p>
+        <ol>
+          <li><time>First light</time><p>Doors open and the flock heads for the far end of the paddock. The hens are early. So are we.</p></li>
+          <li><time>7 a.m.</time><p>First egg round. About two-thirds of the day&rsquo;s eggs are already in the nest boxes.</p></li>
+          <li><time>2 p.m.</time><p>Second round. Then we move the shade cart and refill the water.</p></li>
+          <li><time>Dusk</time><p>The hens put themselves to bed. We count heads and latch the doors. Biscuit, a Great Pyrenees, takes the night shift.</p></li>
+        </ol>
+      </div>
+      <figure class="ph hens__p2"><img src="./media/hen-close.webp" alt="Close-up of a brown hen walking across grass" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="delivery" id="delivery">
+  <div class="wrap grid">
+    <div class="delivery__text">
+      <p class="label label--cream">Delivery</p>
+      <h2 class="h2">Laid Monday. <em>At your door Tuesday.</em></h2>
+      <p class="delivery__lede">From the nest box to your porch in under 48 hours, in an insulated box with a gel pack. We pack on delivery morning, so nothing sits in a warehouse over the weekend.</p>
+      <form class="zip" id="zipForm" novalidate>
+        <label class="label label--cream" for="zip">Do we deliver to you?</label>
+        <div class="zip__row">
+          <input id="zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="ZIP code">
+          <button class="btn btn--yolk" type="submit">Check</button>
+        </div>
+        <p class="zip__msg" id="zipMsg" role="status">Fort Collins to Colorado Springs, Tuesdays and Fridays.</p>
+      </form>
+    </div>
+    <figure class="ph delivery__photo"><img src="./media/delivery-door.webp" alt="A courier leaving a cardboard box at a front door" loading="lazy"></figure>
+  </div>
+  <div class="wrap">
+    <div class="route" id="route">
+      <ol class="steps" id="steps">
+        <li><span class="node" data-node>01</span><div><b>Collected</b><p>Two rounds a day. Anything cracked or odd-looking stays with us.</p></div></li>
+        <li><span class="node" data-node>02</span><div><b>Packed</b><p>Candled by hand and dated at 6 a.m. on delivery day, Tuesday or Friday.</p></div></li>
+        <li><span class="node" data-node>03</span><div><b>Delivered</b><p>An insulated box with a gel pack, on your porch between 10 a.m. and 6 p.m. Leave the empty cartons out and we&rsquo;ll take them back.</p></div></li>
+      </ol>
+      <svg class="beams" aria-hidden="true"></svg>
+    </div>
+    <div class="routemap" id="routeMap">
+      <svg viewBox="0 0 1200 210" preserveAspectRatio="xMidYMid meet" role="img" aria-label="The route an egg takes from the nest box, through the packing shed, to your door">
+        <path id="routePath" class="route__base" fill="none"/>
+        <path id="routeDraw" class="route__line" fill="none"/>
+        <g class="rstop"><circle r="7"/><text></text></g>
+        <g class="rstop"><circle r="7"/><text></text></g>
+        <g class="rstop"><circle r="7"/><text></text></g>
+        <g id="routeNest" class="route__icon"><path d="M-28 4 C -22 22 22 22 28 4" fill="none"/><path d="M-20 12 C -8 18 8 18 20 12" fill="none"/><ellipse cx="-8" cy="-2" rx="7" ry="9" class="e"/><ellipse cx="8" cy="-3" rx="7" ry="9" class="e"/></g>
+        <g id="routeDoor" class="route__icon"><path d="M-15 24 V-10 a15 15 0 0 1 30 0 V24Z" fill="none"/><path d="M-24 24 H24" fill="none"/><circle cx="7" cy="7" r="2.4" class="k"/></g>
+        <g id="routeEgg"><g transform="translate(-9 -13)"><path d="M9 0 C 3 0 0 9 0 16 a9 9 0 0 0 18 0 C 18 9 15 0 9 0Z" class="egg__shell"/><ellipse cx="9" cy="17" rx="4.6" ry="4.2" class="egg__yolk"/></g></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="family" id="family">
+  <div class="wrap">
+    <div class="grid family__top">
+      <figure class="ph family__big"><img src="./media/family-field.webp" alt="Three people working in a green field with mountains behind" loading="lazy"></figure>
+      <div class="family__text">
+        <p class="label">The family</p>
+        <h2 class="h2">Three generations <em>on one gravel road.</em></h2>
+        <p>Our grandfather cut hay on this ground until 1998. After that the fields sat for ten years, until my sister and I bought forty hens, a secondhand chicken tractor and an egg scale from a farm auction, and sold our first dozens out of a cooler at the Fort Collins farmers&rsquo; market.</p>
+        <p>By the second summer we couldn&rsquo;t keep up. Today there are 1,800 hens, eleven people on the payroll, and a mother who still candles the Friday eggs herself. We&rsquo;ve turned down every offer to get bigger than we can look after in person.</p>
+      </div>
+    </div>
+    <div class="grid family__bottom">
+      <blockquote class="quote"><p>If we couldn&rsquo;t walk the whole farm before breakfast, it would be too big.</p><footer class="label">The Meadowlay family</footer></blockquote>
+      <figure class="ph family__small"><img src="./media/woman-hens.webp" alt="A woman sitting on a hay bale among her hens" loading="lazy"></figure>
+      <dl class="mini">
+        <div><dt>Family-run since</dt><dd>2009</dd></div>
+        <div><dt>People on the farm</dt><dd>11</dd></div>
+        <div><dt>Night shift</dt><dd>1 Great Pyrenees</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-label="The farm at sunrise">
+  <figure class="ph band__ph"><img src="./media/barn-sunrise.webp" alt="Old barns in a meadow at sunrise with mountains behind" loading="lazy"></figure>
+  <p class="band__cap label label--cream">6:10 a.m. &middot; First light on the east pasture</p>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__mark">Meadowlay <em>Farm</em></p>
+    <div class="foot__cols">
+      <div><p class="label label--cream">Order</p><a href="#order">A dozen, $9</a><a href="#order">Two dozen, $17</a><a href="#delivery">Delivery area</a></div>
+      <div><p class="label label--cream">The farm</p><a href="#hens">Hens &amp; pasture</a><a href="#family">The family</a></div>
+      <div><p class="label label--cream">Say hello</p><span>orders@meadowlayfarm.example</span><span>(970) 555-0142</span><span>North of Fort Collins, Colorado</span></div>
+    </div>
+    <p class="foot__fine">Meadowlay Farm is a fictional brand and this site is a design concept; the numbers and the people in it are illustrative. Photography and video from Pexels (Rahime G&uuml;l, Alexas Fotos, Erwin Bosman, Robert Schrader, Mizuno K, celal keser, RDNE Stock project, James Cheney). 3D hen: &ldquo;Hen&rdquo; by vinish.dev, CC BY 4.0 (resized, compressed and re-posed). Motion: Anime.js (MIT), ideas from Magic UI Animated Beam and KokonutUI liquid glass (MIT), ported to vanilla JS and CSS. Lighting HDRI from Poly Haven (CC0). Type: Fraunces, Inter, DM Mono.</p>
+  </div>
+</footer>
+
+<div class="sr" id="live" role="status" aria-live="polite"></div>
+<!--ASSETS-->
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
